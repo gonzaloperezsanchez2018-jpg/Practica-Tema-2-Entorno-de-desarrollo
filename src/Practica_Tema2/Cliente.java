@@ -1,10 +1,14 @@
 package Practica_Tema2;
 
+//Datos necesarios para registrar al cliente
+
 public class Cliente {
 
 	String DNI;
 	String Nombre;
 	String Direccion;
+	
+	//Generar constructores
 	
 	public Cliente(String dNI, String nombre, String direccion) {
 		super();
@@ -13,6 +17,7 @@ public class Cliente {
 		Direccion = direccion;
 	}
 
+	//Generar getters y setters
 	public String getDNI() {
 		return DNI;
 	}

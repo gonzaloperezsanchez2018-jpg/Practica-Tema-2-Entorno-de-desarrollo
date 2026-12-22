@@ -1,17 +1,23 @@
 package Practica_Tema2;
 
+//Datos que necesita una cuenta registrada
+
 public class Cuenta {
 	
 	int idCuenta;
 	double Saldo;
 	Cliente cliente;
 	
+	//Generar constructores
+
 	public Cuenta(int idCuenta, double saldo, Cliente cliente) {
 		super();
 		this.idCuenta = idCuenta;
 		Saldo = saldo;
 		this.cliente = cliente;
 	}
+	
+	//Generar getters y setters
 
 	public int getIdCuenta() {
 		return idCuenta;
